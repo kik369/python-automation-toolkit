@@ -1,0 +1,34 @@
+{
+    "product_name": "Python Automation Toolkit",
+    "description": "5 production-ready Python scripts that automate common daily tasks. Save hours per week on web scraping, PDF management, email generation, file organization, and report creation.",
+    "price_usd": 19,
+    "currency": "USD",
+    "category": "Software / Developer Tools",
+    "tags": ["python", "automation", "developer-tools", "productivity", "scripts", "cli-tools", "web-scraping", "pdf-tools", "file-organization", "report-generator"],
+    "target_audience": [
+        "Freelancers who need automation scripts",
+        "Data analysts who process files daily",
+        "Developers who want quick CLI tools",
+        "Students managing research files",
+        "Small business owners organizing data"
+    ],
+    "value_propositions": [
+        "5 scripts that save 5+ hours per week of manual work",
+        "Production-ready, documented, and tested",
+        "Works offline, no API keys needed",
+        "MIT License - use in personal and commercial projects",
+        "Install in 2 minutes, use immediately"
+    ],
+    "gumroad_setup": {
+        "steps": [
+            "Create account at gumroad.com",
+            "Click 'New Product' → Digital Product",
+            "Upload the python-automation-toolkit folder as a ZIP",
+            "Set price to $19 (or $9 for launch promo)",
+            "Add description from LISTING_CONTENT.md",
+            "Connect Stripe/PayPal for payouts",
+            "Publish and share link"
+        ],
+        "human_action_required": "Account setup (KYC) + payment method connection"
+    }
+}
